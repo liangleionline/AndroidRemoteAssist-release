@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/liangleionline/AndroidRemoteAssist-release/releases/download/v1.1.0/remoteassist-1.1.0.apk",
-  "notes": "1.1.0 无人值守模式：打开 App 即自动进入被控模式并开始监听；无障碍自动点掉系统录屏授权弹窗；主控端发起协助被控端直接接通，无需任何人操作（仅限自己的/子女设备使用）。设置页新增三个自动化开关；手机重启后仍需手动打开一次 App。"
+  "versionCode": 7,
+  "versionName": "1.1.1",
+  "apkUrl": "https://github.com/liangleionline/AndroidRemoteAssist-release/releases/download/v1.1.1/remoteassist-1.1.1.apk",
+  "notes": "1.1.1 修复两处：① 打开禁止录屏的应用（在线课堂/支付类）导致录屏被系统回收时不再断开连接，改为暂停画面并自动重新授权，画面自愈，期间点击/返回/桌面照常可用；② 被控端缺录屏授权时不再直接拒绝主控，无人值守模式下先自动补授权再接通。新增「后台弹出授权页」设置（悬浮窗权限）与「当前应用禁止录屏」提示。"
 }
