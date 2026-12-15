@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "apkUrl": "https://github.com/liangleionline/AndroidRemoteAssist-release/releases/download/v1.0.4/remoteassist-1.0.4.apk",
-  "notes": "1. 修复「点功能键提示指令发送失败、但画面还在同步」：主控端过去在 UI 主线程直接写 socket，触发 NetworkOnMainThreadException 并被静默吞掉——这就是控制一直不生效的根因\n2. 控制指令改为入队 + 独立发送线程串行写出，快速连点也不会卡 UI 或丢指令\n3. 被控端的 accept / ack / toast / close 也统一走单线程发送器，全链路不再有主线程网络 IO\n4. 发送异常只提示一次真实异常信息，不再误判为连接断开、也不清空画面"
+  "versionCode": 6,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/liangleionline/AndroidRemoteAssist-release/releases/download/v1.1.0/remoteassist-1.1.0.apk",
+  "notes": "1.1.0 无人值守模式：打开 App 即自动进入被控模式并开始监听；无障碍自动点掉系统录屏授权弹窗；主控端发起协助被控端直接接通，无需任何人操作（仅限自己的/子女设备使用）。设置页新增三个自动化开关；手机重启后仍需手动打开一次 App。"
 }
