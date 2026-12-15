@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.2.0",
-  "apkUrl": "https://github.com/liangleionline/AndroidRemoteAssist-release/releases/download/v1.2.0/remoteassist-1.2.0.apk",
-  "notes": "1.2.0 保活与联网自启动：无障碍常驻 + 前台服务（mediaProjection/specialUse 自适应）+ JobScheduler 15 分钟（要求有网）+ AlarmManager 30 分钟 + 开机/解锁/更新广播兜底；联网瞬间即可恢复监听，断网不唤醒不耗电。用户主动停止监听后不再被拉起。新增忽略电池优化与系统自启动管理入口。"
+  "versionCode": 9,
+  "versionName": "1.2.1",
+  "apkUrl": "https://github.com/liangleionline/AndroidRemoteAssist-release/releases/download/v1.2.1/remoteassist-1.2.1.apk",
+  "notes": "1.2.1 修复「被控端已授权但主控端提示需要授权」：Android 14 要求 getMediaProjection 之前前台服务必须是 mediaProjection 类型，联网自启动起来的服务是 specialUse 类型，导致投影创建失败。现在建投影前会显式升级类型；任何采集失败都会清掉废令牌并自动重新授权，不再越点越失败；accept 改为「采集就绪后再回」，避免已连接秒断；失败原因（异常类型+信息）会显示在主控端状态栏。"
 }
