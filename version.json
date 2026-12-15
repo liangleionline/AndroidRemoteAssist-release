@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://github.com/liangleionline/AndroidRemoteAssist-release/releases/download/v1.0.2/remoteassist-1.0.2.apk",
-  "notes": "1. 修复：工具栏「返回 / 桌面 / 多任务」点击没有任何反应。控制指令改为投递到主线程执行，并检查系统动作的真实返回值\n2. 新增执行回执：主控端状态栏会显示「已发送」→「被控端已执行」或具体失败原因，不再静默\n3. 返回键失败时手势导航机型自动改用边缘滑动兜底；桌面键失败时改用隐式启动桌面\n4. 会话建立时回传无障碍就绪状态，连上就能看出这条操作通道通不通"
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://github.com/liangleionline/AndroidRemoteAssist-release/releases/download/v1.0.3/remoteassist-1.0.3.apk",
+  "notes": "1. 录屏授权只需申请一次：开启监听时授权后，采集通道常驻复用，后续会话不再弹「共享屏幕」\n2. 新增版本握手与回执自检：被控端建会话后主动回 hello，主控端能看到「操作通道双向已联通」\n3. 工具栏动作 2.5 秒无回执会明确提示，并显示被控端版本，便于判断是不是对端版本太旧\n4. 指令发送失败（连接已断）现在会直接提示，不再静默"
 }
