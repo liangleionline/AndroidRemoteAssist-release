@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/liangleionline/AndroidRemoteAssist-release/releases/download/v1.0.1/remoteassist-1.0.1.apk",
-  "notes": "1. 修复「被控端同意后主控显示连接已结束」：录屏被系统中止（最常见是屏幕熄灭）时，现在会把真实原因回传主控\n2. 会话期间被控端保持屏幕常亮，避免熄屏中断录屏\n3. 新增设置页面：画质档位（流畅/标准/高清）、在线更新、关于\n4. 新增在线更新：检查更新 -> 下载 -> 直接调起安装"
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/liangleionline/AndroidRemoteAssist-release/releases/download/v1.0.2/remoteassist-1.0.2.apk",
+  "notes": "1. 修复：工具栏「返回 / 桌面 / 多任务」点击没有任何反应。控制指令改为投递到主线程执行，并检查系统动作的真实返回值\n2. 新增执行回执：主控端状态栏会显示「已发送」→「被控端已执行」或具体失败原因，不再静默\n3. 返回键失败时手势导航机型自动改用边缘滑动兜底；桌面键失败时改用隐式启动桌面\n4. 会话建立时回传无障碍就绪状态，连上就能看出这条操作通道通不通"
 }
